@@ -1,9 +1,15 @@
-### deploy applocation using yaml files
-PS D:\GitHub\sb-k8s-demo> docker build -t sb-k8s-demo .
-docker image tag sb-k8s-demo:latest  indrajith007/sb-k8s-demo:latest
-docker login https://index.docker.io/v1/ -u indrajith007 -p Axx@123$
-ocker push  indrajith007/sb-k8s-demo:lates
-# execute deployment yaml file
+### deploy application using yaml files
+
+  --for sepecific version
+	docker build -t sb-k8s-demo-demo:1.0 .
+	docker image tag sb-k8s-demo-demo:1.0 indrajith007/sb-k8s-demo-demo:1.0
+	docker image push indrajith007/sb-k8s-demo-demo:1.0
+  -- for latest version by default
+	PS D:\GitHub\sb-k8s-demo> docker build -t sb-k8s-demo .
+	docker image tag sb-k8s-demo:latest  indrajith007/sb-k8s-demo:latest
+	docker login https://index.docker.io/v1/ -u indrajith007 -p Axx@123$
+	docker push  indrajith007/sb-k8s-demo:latest
+# execute deployment YAML file
 
 		kubectl apply -f sb-k8s-demo-deployment.yaml
 
